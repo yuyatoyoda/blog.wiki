@@ -1,26 +1,26 @@
 Welcome to the blog wiki!
 
 ### ユーザー機能
-* [ ] deviseの導入
+* [x] deviseの導入
 
 ### articleのCRUD
-* [ ] 一覧
-* [ ] 新規作成
-* [ ] 個々のarticleページ
-* [ ] 編集
-* [ ] 削除
+* [x] 一覧
+* [x] 新規作成
+* [x] 個々のarticleページ
+* [x] 編集
+* [x] 削除
 
 ### commentのCRUD
-* [ ] ルーティング
-* [ ] 一覧
-* [ ] 新規作成
-* [ ] 編集
-* [ ] 削除
+* [x] ルーティング
+* [x] 一覧
+* [x] 新規作成
+* [x] 編集
+* [x] 削除
 
 ### deviseのカスタマイズ
-* [ ] userとarticle,commentの関連付け
-* [ ] 登録のときに名前を入力してもらう
-* [ ] user_id = curent_user.idのときだけ編集・削除できるようにする
+* [x] userとarticle,commentの関連付け
+* [x] 登録のときに名前を入力してもらう
+* [x] user_id = curent_user.idのときだけ編集・削除できるようにする
 
 ### admin
 * [ ] 投稿削除
