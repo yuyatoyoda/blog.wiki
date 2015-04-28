@@ -23,9 +23,8 @@ Welcome to the blog wiki!
 * [x] user_id = curent_user.idのときだけ編集・削除できるようにする
 
 ### admin
-* [ ] 投稿削除
-* [ ] ユーザー一覧
-* [ ] ユーザー削除
+* [x] RailsAdminインストール
+* [x] adminでのログインができるようにviewを微調整
 
 ### お気に入り
 * [ ] article
