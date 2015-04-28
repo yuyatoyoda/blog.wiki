@@ -36,20 +36,25 @@ Welcome to the blog wiki!
 * [ ] フォロワー一覧
 
 ### メール送信機能
-* [ ] mailer
+* [ ] mailer導入
 
 ### プロフィール画像の設定
-* [ ] carrierwave
+* [ ] carrierwave導入
 
 ### 画像アップロード
 * [ ] carrierwave
+
+### 検索機能
+* [ ] ユーザーごとの投稿に飛ぶ
+* [ ] 項目の検索
 
 ### Facebookとの連動
 * [ ] Facebookログイン
 * [ ] Facebookグループへarticle,comment,お気に入り反映
 * [ ] 友達関係反映
 
+### スタイリング
+* [ ] Bootstrap導入
+
 ### その他
-* [ ] 検索機能
-* [ ] スタイリング
 * [ ] 見直し
