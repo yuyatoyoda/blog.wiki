@@ -28,11 +28,11 @@ Welcome to the blog wiki!
 
 ### お気に入り
 * [ ] article
-　　　* [ ] アクション
+　　　* [x] アクション、MVC
 　　　* [ ] 一覧、削除
 
 * [ ] comment
-     * [ ] アクション
+     * [ ] アクション、MVC
      * [ ] 一覧、削除
 
 ### フォロー
