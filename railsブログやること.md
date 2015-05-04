@@ -46,7 +46,7 @@ Welcome to the blog wiki!
 ### プロフィール画像の設定 3h
 * [ ] carrierwave導入
 
-### 画像アップロード 1h
+### 画像アップロード 3h
 * [ ] carrierwave
 
 ### 検索機能 4h
