@@ -61,5 +61,5 @@ Welcome to the blog wiki!
 ### スタイリング 10h 
 * [ ] Bootstrap導入
 
-### その他 10h
+### その他 5h
 * [ ] 見直し
