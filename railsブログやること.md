@@ -37,6 +37,7 @@ Welcome to the blog wiki!
 
 ### フォロー 6h
 * [x] MVC
+* [x] プロフィール編集でnameを登録できるようにする
 * [x] フォロー一覧
 * [x] フォロワー一覧
 
