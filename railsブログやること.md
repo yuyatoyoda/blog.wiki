@@ -45,10 +45,10 @@ Welcome to the blog wiki!
 * [x] mailer導入
 
 ### プロフィール画像の設定 3h
-* [ ] carrierwave導入
+* [x] carrierwave導入、controllerとviewをいじる
 
 ### 画像アップロード 3h
-* [ ] carrierwave
+* [ ] controllerとviewをいじる
 
 ### 検索機能 4h
 * [ ] ユーザーごとの投稿に飛ぶ
