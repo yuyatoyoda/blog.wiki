@@ -31,9 +31,9 @@ Welcome to the blog wiki!
 　　　* [x] MVC
 　　　* [x] 一覧、削除
 
-* [ ] comment 2h 
-     * [ ] MVC
-     * [ ] 削除
+* [x] comment 2h 
+     * [x] MVC
+     * [x] 削除
 
 ### フォロー 6h
 * [x] MVC
@@ -42,7 +42,7 @@ Welcome to the blog wiki!
 * [x] フォロワー一覧
 
 ### メール送信機能 3h
-* [ ] mailer導入
+* [x] mailer導入
 
 ### プロフィール画像の設定 3h
 * [ ] carrierwave導入
