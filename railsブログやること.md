@@ -48,7 +48,7 @@ Welcome to the blog wiki!
 * [x] carrierwave導入、controllerとviewをいじる
 
 ### 画像アップロード 3h
-* [ ] controllerとviewをいじる
+* [x] controllerとviewをいじる
 
 ### 検索機能 4h
 * [ ] ユーザーごとの投稿に飛ぶ
