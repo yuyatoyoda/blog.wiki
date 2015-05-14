@@ -51,8 +51,8 @@ Welcome to the blog wiki!
 * [x] controllerとviewの設定
 
 ### 検索機能 4h
-* [ ] ユーザーページにその人の日報一覧
-* [ ] フォームでの検索（ransack導入）
+* [x] ユーザーページにその人の日報一覧
+* [x] フォームでの検索（ransack導入）
 
 ### Facebookとの連動 20h
 * [ ] Facebookログイン
