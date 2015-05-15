@@ -55,9 +55,9 @@ Welcome to the blog wiki!
 * [x] フォームでの検索（ransack導入）
 
 ### Facebookとの連動 20h
-* [ ] Facebookログイン
-* [ ] Facebookグループへarticle,comment,お気に入り反映
-* [ ] プロフィール反映
+* [x] Facebookログイン
+* [ ] Herokuに公開、permission申請しFacebookグループへarticle,comment,お気に入り反映→後回し
+* [ ] プロフィールとグループのfeedをブログに反映
 
 ### スタイリング 10h 
 * [ ] Bootstrap導入
