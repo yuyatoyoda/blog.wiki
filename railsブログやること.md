@@ -57,7 +57,8 @@ Welcome to the blog wiki!
 ### Facebookとの連動 20h
 * [x] Facebookログイン
 * [ ] Herokuに公開、permission申請しFacebookグループへarticle,comment,お気に入り反映→後回し
-* [ ] プロフィールとグループのfeedをブログに反映
+* [ ] プロフィールをブログに反映
+* [ ] グループのfeedをブログに反映→後回し
 
 ### スタイリング 10h 
 * [ ] Bootstrap導入
