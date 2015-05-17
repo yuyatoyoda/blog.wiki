@@ -54,14 +54,16 @@ Welcome to the blog wiki!
 * [x] ユーザーページにその人の日報一覧
 * [x] フォームでの検索（ransack導入）
 
-### Facebookとの連動 20h
-* [x] Facebookログイン
-* [ ] Herokuに公開、permission申請しFacebookグループへarticle,comment,お気に入り反映→後回し
-* [ ] プロフィールをブログに反映
-* [ ] グループのfeedをブログに反映→後回し
+### Facebookログイン 15h
+* [x] Omniauth導入
+* [ ] プロフィール（名前・プロフィール画像）をブログに反映
 
 ### スタイリング 10h 
 * [ ] Bootstrap導入
+
+### Facebookへarticle,comment,お気に入り反映 40h
+* [ ] Herokuに公開、permission申請
+* [ ] controllerとviewを作る
 
 ### その他 5h
 * [ ] 見直し
