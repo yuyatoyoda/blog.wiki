@@ -56,7 +56,7 @@ Welcome to the blog wiki!
 
 ### Facebookログイン 15h
 * [x] Omniauth導入
-* [ ] プロフィール（名前・プロフィール画像）をブログに反映
+* [x] プロフィール（名前・プロフィール画像）をブログに反映
 
 ### スタイリング 10h 
 * [ ] Bootstrap導入
