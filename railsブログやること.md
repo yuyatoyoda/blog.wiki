@@ -59,7 +59,8 @@ Welcome to the blog wiki!
 * [x] プロフィール（名前・プロフィール画像）をブログに反映
 
 ### スタイリング 10h 
-* [ ] Bootstrap導入
+* [x] Bootstrap導入
+* [x] 各ページのデザイン
 
 ### Facebookへarticle,comment,お気に入り反映 40h
 * [ ] Herokuに公開、permission申請
