@@ -62,9 +62,10 @@ Welcome to the blog wiki!
 * [x] Bootstrap導入
 * [x] 各ページのデザイン
 
-### Facebookへarticle,comment,お気に入り反映 40h
-* [ ] Herokuに公開、permission申請
-* [ ] controllerとviewを作る
+### Facebookへarticle,comment,お気に入り反映→Facebook連携 40h
+* [x] Herokuに公開、permission申請→Herokuに公開
+* [ ] controllerとviewを作る→ユーザーのプロフィール取得
+* [ ] →Facebookプラグインでいいねボタン設置
 
 ### その他 5h
 * [ ] 見直し
