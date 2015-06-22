@@ -69,3 +69,7 @@ Welcome to the blog wiki!
 
 ### その他 5h
 * [ ] 見直し
+
+### RSpec 20h
+
+### N+1問題解消　5h
